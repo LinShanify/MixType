@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>越用越懂你</b><br>
-  Mac 上中英文连着打，不用切换输入法。完全离线，词库只在你自己的设备和你自己的 iCloud 里。
+  Mac 上中文、英文混在一句里打，不用切换输入法。完全离线，词库只在你自己的设备和你自己的 iCloud 里。
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/mac-candidates.png" width="560" alt="MixType 候选框，按 ↓ 展开成候选表">
+  <img src="assets/mac-candidates.png" width="560" alt="在文本编辑里打 zhege bug mingtian fix yixia：前面已经是「这个bug明天fix」，候选框里是一下">
 </p>
 
 <p align="center">
@@ -58,6 +58,10 @@
 
 学错的不会一直留着：自动学到的词半年没在任何设备上用过就淡出；你自己加的词不会动。学乱了可以在「我的词库」里重置，从头学。
 
+<p align="center">
+  <img src="assets/mac-settings.png" width="560" alt="设置里的「纠错」：自动纠正、不再纠正、中文改选，每条记着次数和时间">
+</p>
+
 ## 选词和系统拼音一样
 
 | 按键 | 作用 |
@@ -72,10 +76,6 @@
 可选「整句更准」：下载约 390 MB 的语法模型，按整句挑字，同音字选错少很多，打字速度不变；关掉即删除。
 
 ## 完全离线，只经过你自己的 iCloud
-
-<p align="center">
-  <img src="assets/mac-settings.png" width="560" alt="MixType 设置">
-</p>
 
 - 打字、选词、学习都在本机完成，没有账号，没有统计；只记单个词和词与词的先后，不记句子
 - 登录了 iCloud 的几台 Mac 之间自动同步：我的词库、字词排序、纠错、模糊音。数据在你 iCloud 云盘的「MixType」文件夹，不经过任何服务器；设置里可以关掉，关掉就什么都不出这台 Mac
@@ -110,9 +110,7 @@ Kubernetes	kubernetes
 和 Mac 版用同一套输入引擎，键盘按 iOS 自带拼音键盘量过；学到的经你自己的 iCloud 和 Mac 共用。还没上架。
 
 <p align="center">
-  <img src="assets/iphone-typing.gif" width="260" alt="iPhone 上中英混打">
-  &nbsp;&nbsp;
-  <img src="assets/touch-zones.gif" width="420" alt="按键判定区跟着你的手指挪">
+  <img src="assets/touch-zones.gif" width="360" alt="按键判定区：每个键的判定区挪到你手指常落的地方，字母本身不动">
 </p>
 
 ## 系统要求
