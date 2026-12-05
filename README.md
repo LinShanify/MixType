@@ -117,6 +117,10 @@ Kubernetes	kubernetes
 
 macOS 13 或更高，Apple 芯片和 Intel 芯片都可以。目前支持简体中文和英文。
 
+## 隐私
+
+MixType 不收集任何数据，打字全在本机。详见[隐私政策](PRIVACY.md)。
+
 ## 用到的开源项目
 
 输入引擎 [librime](https://github.com/rime/librime) 与 librime-lua，自动更新 [Sparkle](https://sparkle-project.org)，可选的整句模型来自万象（amzxyz/RIME-LMDG，CC-BY-4.0）。词库来自 jieba、THUOCL、HanLP、SCOWL、Tatoeba、pinyin-data、phrase-pinyin-data。许可证随安装包附在 `MixType.app/Contents/Resources/SharedSupport/LICENSES/`。
