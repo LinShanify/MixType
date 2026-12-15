@@ -1,36 +1,25 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" alt="MixType">
+  <img src="assets/icon.png" width="96" alt="MixType">
 </p>
-
 <h1 align="center">MixType</h1>
-
+<p align="center"><b>拼音和英文，接着打。</b><br>一款在 Mac 上学习你用词习惯的输入法。</p>
 <p align="center">
-  <b>越用越懂你</b><br>
-  Mac 上连着打拼音和英文，不用切换输入法。打字和学习都在本机完成。
-</p>
-
-<p align="center">
-  <a href="https://github.com/LinShanify/MixType/releases/latest"><img src="https://img.shields.io/github/v/release/LinShanify/MixType?label=%E6%9C%80%E6%96%B0%E7%89%88&color=26262a" alt="最新版"></a>
-  <img src="https://img.shields.io/badge/macOS-13%2B-555" alt="macOS 13+">
-  <img src="https://img.shields.io/badge/Apple%20%E8%8A%AF%E7%89%87%20%7C%20Intel-%E9%80%9A%E7%94%A8-555" alt="Apple 芯片和 Intel 通用">
-  <img src="https://img.shields.io/badge/%E7%BD%91%E7%BB%9C-%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF-2ea44f" alt="完全离线">
-</p>
-
-<p align="center">
-  <img src="assets/mac-candidates.png" width="560" alt="在文本编辑里打 zhege bug mingtian fix yixia：前面已经是「这个bug明天fix」，候选框里是一下">
-</p>
-
-<p align="center">
-  <a href="https://github.com/LinShanify/MixType/releases/latest"><b>下载最新版</b></a> ·
-  <a href="#安装">安装</a> ·
+  <a href="https://github.com/LinShanify/MixType/releases/download/v0.9.1/MixType-0.9.1.pkg"><b>下载 Mac 版 0.9.1</b></a> ·
+  <a href="#安装和更新">安装和更新</a> ·
+  <a href="PRIVACY.md">隐私说明</a> ·
   <a href="#english">English</a>
 </p>
+<p align="center">macOS 13 及以上 · Apple 芯片和 Intel · 免费</p>
 
-打开「MIX」菜单，进入设置里的「中英混打」，可以直接试下面这些句子。
+## 一句话，三种打法
 
-## 连着打，或者分几段打
+想打 **帮我 check 一下 deadline**，直接连着打，也可以停下来选几个词，再接着打英文。全程不用切换输入法。
 
-**想打「帮我 check 一下 deadline」**，下面三种打法都可以。每行打完再按一次空格。
+<p align="center">
+  <img src="assets/mac-typing.png" width="820" alt="中英混打页，整句输入拼音和英文，结果为帮我 check 一下 deadline">
+</p>
+
+每行最后再按一次空格。中间的空格表示你按下空格键确认前面那一段。
 
 | 打法 | 按键 |
 | --- | --- |
@@ -38,93 +27,81 @@
 | 分段 | `bangwo checkyixia deadline` |
 | 逐词 | `bangwo check yixia deadline` |
 
-偏好「帮我check一下deadline」？在「排版与候选框」里关掉「中英文之间加空格」，按键方式不变。
+习惯写「帮我check一下deadline」？在「排版与候选框」里关掉「中英文之间加空格」。三种打法都能用。
 
-| 你打的 | 出来的 |
-| --- | --- |
-| `sheheard` | she heard |
-| `wecan reviewthe draft` | we can review the draft |
-| `woyongMixType` | 我用 MixType |
-| `bangwochekcyixia` | 帮我 check 一下 |
-| `recieve` | receive |
+英文照常按空格。偶尔漏了空格，`sheheard` 也能打出 `she heard`。想保留名字里的大小写，直接打 `woyongMixType`，就会得到「我用 MixType」。遇到英文纠错改错了，马上按一下删除键，可以退回原来的拼法。
 
-英文也可以照常按空格。碰到不熟悉的名字，自己断词更稳。纠错后马上按删除键，可以退回原来的拼法。终端、VS Code、Xcode 等应用默认用英文，单按 Shift 切到中英混打。
+## 你打 shijian，想要「时间」还是「事件」？
 
-## 同样打 shijian，哪个词排第一？
-
-在「文字学习」的演示里，在「报警」后选两次「事件」。再看两行结果，一行是「报警事件」，另一行仍是「会议时间」。演示只在当前页面生效。日常打字和「中英混打」页里的试打都会参与学习。
+打开「文字学习」，在「报警」后选两次「事件」。你会看到「报警事件」排到了前面，「会议时间」仍然保留。MixType 会看前面选了什么词，再决定同音词的顺序。
 
 <p align="center">
-  <img src="assets/mac-learning.png" width="620" alt="文字学习里的选词演示、学习速度和学习记录">
+  <img src="assets/mac-learning.png" width="820" alt="选词演示完成后，会议接时间，报警接事件。下方可调整学习速度和查看学习记录">
 </p>
 
-「文字学习」里可以选择谨慎、标准或积极，查看每种习惯要学几次。要查某个词什么时候记住的，或者撤销一次纠错，打开下方的学习记录。
+演示不会写入词库。日常输入和「中英混打」里的试打会参与学习。在「文字学习」里可以调整学习速度，查看和撤销已经记住的改选、拼写和断句。
 
-## 这台 Mac 的学习报告
+## 这台 Mac 学到了什么？
 
-打开「学习报告」，选近 7 天或近 30 天，看看自己确认了多少次中文、英文和中英混打，哪些拼音容易打错。整句打完按一次空格，计一次确认。单词搭配、选词和纠错记录可以展开看，具体词语默认隐藏。
+「学习报告」可以看近 7 天或近 30 天的中文、英文、混打比例，以及常见的拼音手误。下图是演示数据。
+
+<p align="center">
+  <img src="assets/mac-report.png" width="820" alt="学习报告示例，展示每日输入次数、语言比例和拼音手误">
+</p>
+
+- 按空格或选词确认一段，记一次。同一段里有中文也有英文，才算混打。代码场景和识别为地址的输入不计入。
+- 每日统计只在本机保留，最多 30 天，不通过 iCloud 同步。升级前的输入次数不会补算。
+- 当前词库、常用搭配和改选记录按已有记录展示，不受日期筛选影响。具体词语默认隐藏，想看时再展开。
 
 ## 选词和改字
 
 | 按键 | 作用 |
 | --- | --- |
-| `1`–`9` | 选第几个候选 |
-| `空格` | 选高亮的候选 |
-| `←` `→` | 移动高亮 |
-| `⌥ ←` `⌥ →` | 回到前后词段改选 |
-| `↓` | 展开成候选表，方向键上下左右选 |
-| `回车` | 整句连打时保留末段字母。手动移动高亮后按回车选中该词。单个英文拼错时可能自动纠正 |
-| `-` `=` | 翻页 |
+| 空格 | 确认输入，回到前面改词时可以确认整句 |
+| ⌥ ← 或 ⌥ → | 切到前一个或后一个词，改选时保留后面的内容 |
+| 1 到 9 | 按编号选候选词。输入 `A100`、`PCIe5` 等型号时，数字可以直接跟在字母后面 |
+| ← 或 → | 移动高亮位置 |
+| ↓ | 展开候选表，再用方向键选择 |
+| Esc | 先收起展开的候选表，或取消还没确认的输入 |
+| 回车 | 整句连打时保留末段字母。移动高亮后按回车可选择高亮词。单个英文拼错时可能自动纠正 |
+
+终端、VS Code、Xcode 等应用默认用英文。单按 Shift 可以切到中英混打。要改应用列表或切换方式，打开「App 输入偏好」。
+
+## 安装和更新
+
+1. 下载 [MixType-0.9.1.pkg](https://github.com/LinShanify/MixType/releases/download/v0.9.1/MixType-0.9.1.pkg)，双击安装到当前用户。安装包和程序均经过 Apple 公证。
+2. 在菜单栏的输入法菜单中选择 MixType。若列表中没有，在「系统设置 → 键盘 → 输入法」中添加。
+3. 从「MIX」菜单打开设置，进入「中英混打」，照着例句试一遍。
+
+已经安装的用户可以在「MIX」菜单里点「检查更新…」。默认每天检查一次更新。开启后台下载后，MixType 会等这句打完、空闲一分钟再安装。可以在「关于 MixType」里修改更新选项。
 
 ## 词库和同步
 
-词库保存在 `~/Library/Application Support/MixType/`。需要在自己的设备间共享词库和学习习惯时，可以打开 iCloud 同步。学习报告里的每日输入次数只留在本机，最多保留 30 天。同步和检查更新可以分别关闭。
+打字、选词和学习在本机完成。Mac 默认开启「用 iCloud 同步」，登录同一个 Apple 账户并启用 iCloud 云盘后，可以在自己的设备间共享词库和学习习惯。可在「iCloud 同步」里关闭。详见[隐私说明](PRIVACY.md)。
 
-## 安装
+在「文字学习 → 我的词库」里可以加词、导入或导出。词库存放在 `~/Library/Application Support/MixType/`。导入时每行一个词，用 Tab 分隔。加 `!` 表示优先显示。
 
-1. 在 [Releases](https://github.com/LinShanify/MixType/releases/latest) 下载最新的 `MixType-版本号.pkg`，双击安装。装到当前用户，不需要管理员密码
-2. 安装程序会自动添加输入法。如果菜单栏没有「MIX」，到 系统设置 → 键盘 → 输入法 里添加 MixType
-3. 菜单栏「MIX」→「MixType 设置…」可以改标点、管理词库。
-
-安装包和程序均使用 Developer ID 签名并经过 Apple 公证。
-
-## 更新
-
-默认每天检查一次更新。开启后台下载后，MixType 会等当前这句打完并空闲一分钟，再安装更新。也可以在菜单栏「MIX」→「检查更新…」手动检查。想先试新版，可以在设置的「关于」里打开「收测试版」。
-
-## 自己的词库
-
-设置里可以加词、导入、导出。文件每行一个词，用 Tab 分隔：
-
-```
+```text
 米哈游	mihayou	50	!
 Kubernetes	kubernetes
 ```
 
-`!` 表示这串字母一打就排第一。不加的话只进候选，不挤掉常用词。
+## iPhone 和 iPad
 
-## iPhone 版（开发中）
-
-iPhone 键盘和 Mac 版使用同一套输入引擎。键盘会根据手指常落的位置调整按键判定范围。iPhone 版仍在测试。
+移动版仍在测试。与 Mac 共用输入引擎，另外会根据手指常落的位置微调按键判定范围。字母的位置不动。
 
 <p align="center">
-  <img src="assets/touch-zones.gif" width="360" alt="按键判定区：每个键的判定区挪到你手指常落的地方，字母本身不动">
+  <img src="assets/touch-zones.gif" width="380" alt="iPhone 键盘按键判定范围随触点变化">
 </p>
 
-## 系统要求
+## 开源组件
 
-macOS 13 或更高，Apple 芯片和 Intel 芯片都可以。目前支持简体中文和英文。
+输入引擎使用 [librime](https://github.com/rime/librime) 和 librime-lua，更新使用 [Sparkle](https://sparkle-project.org)。词库和拼音数据来自万象拼音、AOSP PinyinIME、SCOWL、pinyin-data 和 phrase-pinyin-data。许可证随安装包附在 `MixType.app/Contents/Resources/SharedSupport/LICENSES/`。
 
-## 隐私
+## English
 
-MixType 在本机处理按键和学习记录，开发者不会收到你的输入或学习报告。详见[隐私政策](PRIVACY.md)。
+MixType is a free macOS input method for typing Chinese pinyin and English in the same sentence. Type `bangwocheckyixia` and press Space to get “帮我 check 一下”. Use Option and the left or right arrow to revisit an earlier word without losing the rest of the sentence.
 
-## 用到的开源项目
+MixType learns from your choices on your Mac. The activity report shows 7 or 30 days of typing patterns. Daily counts stay on this device. You can turn off iCloud sync and automatic updates independently.
 
-输入引擎 [librime](https://github.com/rime/librime) 与 librime-lua，自动更新 [Sparkle](https://sparkle-project.org)。词库和拼音数据使用万象拼音（rime-wanxiang）、AOSP PinyinIME、SCOWL、pinyin-data 和 phrase-pinyin-data。许可证随安装包附在 `MixType.app/Contents/Resources/SharedSupport/LICENSES/`。
-
----
-
-<a id="english"></a>
-
-**English** · Type Chinese pinyin and English in the same sentence without switching keyboards. Try `bangwocheckyixia` followed by Space to get “帮我 check 一下”. MixType learns from your choices on your Mac. The report shows 7 or 30 days of typing activity. Daily counts stay on this device. You can turn off iCloud sync and automatic updates separately. Requires macOS 13 or later on Apple silicon or Intel. [Download the latest release](https://github.com/LinShanify/MixType/releases/latest).
+[Download MixType for Mac](https://github.com/LinShanify/MixType/releases/latest) · macOS 13 or later · Apple silicon and Intel · [Privacy](PRIVACY.md)
